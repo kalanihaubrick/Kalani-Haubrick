@@ -1,5 +1,8 @@
-# 💫 About Me:
- Kalani Haubrick de Mattos<br>I am a Software Engineer currently working at Fundação Cesgranrio, focusing on state-level educational assessments for public school students, from 2nd grade of elementary school to the 3rd year of high school. I develop applications for generating databases, printing assessment materials, and building systems to ensure data consistency and result analysis.<br><br>I’m currently pursuing a Bachelor’s degree in Information Systems at Estácio College. My tech stack includes C#, .NET, SQL, TypeScript, Angular, and JavaScript, and I have advanced English proficiency.<br><br>One of my most significant achievements was contributing to SAEB, Brazil's largest national assessment, reaching around 8.4 million students. This experience challenged me to handle massive datasets and greatly enhanced my knowledge of SQL and stored procedure optimization.<br><br>I have a meticulous profile, with strong attention to detail and a deep commitment to delivering high-quality and effective solutions.
+## 👋 Hi, I'm Kalani Haubrick
+🎓 Software Engineer at Fundação Cesgranrio  
+🧠 Focused on large-scale educational assessments for public schools (2nd grade to 3rd year of high school)  
+🛠️ I build tools for data processing, printing assessment materials, and validating large datasets  
+
 
 
 ## 🌐 Socials:
